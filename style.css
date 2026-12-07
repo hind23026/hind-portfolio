@@ -79,3 +79,50 @@ a:hover {
 #lang-btn:hover {
     background-color: #7C3AED;
 }
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #A78BFA;
+}
+
+nav a {
+    margin-inline-start: 20px;
+}
+.hero {
+    padding: 80px 0;
+}
+
+.hero h1 {
+    font-size: 56px;
+    color: #F5F5F5;
+}
+
+.hero h1 span {
+    color: #A78BFA;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #8B5CF6;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin-inline-end: 12px;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 1px solid #8B5CF6;
+}
+
+.hero p {
+    color: #A1A1AA;
+    font-size: 18px;
+    margin-bottom: 25px;
+}

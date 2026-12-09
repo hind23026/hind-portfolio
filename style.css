@@ -90,7 +90,10 @@ nav a {
     margin-inline-start: 20px;
 }
 .hero {
-    padding: 80px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
 }
 
 .hero h1 {
@@ -120,4 +123,37 @@ nav a {
     color: #A1A1AA;
     font-size: 18px;
     margin-bottom: 25px;
+}
+.code-card {
+    background-color: #15151D;
+    border: 1px solid #292536;
+    border-radius: 12px;
+    padding: 20px;
+    font-family: monospace;
+    font-size: 15px;
+    text-align: left;
+    line-height: 1.7;
+    color: #86EFAC;
+}
+
+.dots {
+    margin-bottom: 15px;
+}
+
+.dots span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-inline-end: 8px;
+}
+
+.red { background-color: #EF4444; }
+.yellow { background-color: #EAB308; }
+.green { background-color: #22C55E; }
+
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
 }
